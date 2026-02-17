@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tech Fest 2026</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+  background-color: rgb(13, 20, 48);
+  position:sticky;
+  top: 0;
+}
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+  text-align: center;
+}
+.navbar li {
+  display: inline-block;
+  margin: 0 15px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 10px 15px;
+}
+.navbar a:hover {
+  background-color: royalblue;
+  color: black;
+  border-radius: 8px;
+}
+
+/* Head Banner */
+.head_ban{
+  height: 300px;
+  background-image: url("head_banner.png");
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position-y:-525px;
+  background-size:fill; 
+
+}
+
+
+/* Event */
+.event {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+}
+.box {
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  background-color:rgb(13, 20, 48) ;
+  box-shadow: 0 5px 15px royalblue;
+  text-align: center;
+  color: white;
+}
+.box:hover{
+    transform:scale(1.1);
+}
+/* TABLE */
+table {
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  box-shadow: 2px 2px 20px royalblue;
+}
+th, td {
+  border: 2px solid white;
+  padding: 12px;
+  text-align: center;
+  
+}
+th {
+  background-color: rgb(13, 20, 48);
+  color: white;
+}
+tr:hover {
+  background-color:royalblue;
+  color:white;
+}
+
+/* REGISTER BUTTON */
+.reg-btn {
+  display: block;
+  margin: 40px auto;
+  padding: 15px 40px;
+  font-size: 18px;
+  background-color: rgb(13, 20, 48);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  animation: pulse 2s infinite;
+  box-shadow: 2px 2px 5px royalblue;
+}
+.reg-btn:hover {
+  transform: scale(1.1);
+  background-color: royalblue;
+  color: black;
+}
+@keyframes pulse {
+  50% { transform: scale(1.05); }
+}
+
+/* FOOTER */
+footer {
+  background-color: rgb(13, 20, 48);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.help-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  background-color: royalblue;
+  color: white;
+  padding: 6px 20px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  opacity: 0.5; 
+}
+
+/* Become clear on hover */
+.help-btn:hover {
+  opacity: 1;
+  background-color: royalblue;
+}
+
+/* media query*/
+@media (max-width:600px) {
+  .event{
+    flex-direction: column;
+    align-items: center;
+  }
+  .box {
+    margin-bottom: 20px;
+  }
+  .navbar li {
+    display: block;
+    margin: 10px 0;
+  }
+  .head_ban{
+    height: 180px;
+    background-position-x:-280px ;
+    background-position-y:-200px ;
+    background-size: cover;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="help.html" class="help">Help</a></li>
+  </ul>
+</div>
+
+<div class="head_ban">
+  
+</div>
+
+<div class="event">
+  <div class="box">Coding Contest</div>
+  <div class="box">Robotics Show</div>
+  <div class="box">AI Workshop</div>
+</div>
+
+<table>
+    <tr>
+        <th>Event</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Venue</th>
+    </tr>
+    <tr>
+        <td>Coding</td>
+        <td>10 Feb</td>
+        <td>10 AM</td>
+        <td>Lab</td>
+    </tr>
+    <tr>
+        <td>Robotics</td>
+        <td>10 Feb</td>
+        <td>1 PM</td>
+        <td>Hall</td>
+    </tr>
+    <tr>
+        <td>AI</td>
+        <td>11 Feb</td>
+        <td>9 AM</td>
+        <td>Seminar</td>
+    </tr>
+</table>
+
+<a href="register.html">
+<button class="reg-btn">Register Now</button>
+</a>
+
+<footer>
+© 2026 Tech Fest | Designed by Vino
+<a href="help.html" class="help-btn">Help</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+
+<style>
+body {
+  font-family: Arial;
+  background-color: whitesmoke;
+}
+
+.form-box {
+  width: 350px;
+  background-color: white;
+  padding: 25px;
+  margin: 50px auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgb(13, 20, 48) ;
+}
+
+h2 {
+  text-align: center;
+  color: rgb(13, 20, 48) ;
+}
+
+input {
+  width: 320px;
+  padding: 10px;
+  margin-top: 10px;
+}
+select{
+  width: 345px;
+  padding: 10px;
+  margin-top: 10px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: rgb(13, 20, 48);
+  color: white;
+  border: none;
+  border-radius: 20px;
+}
+
+button:hover {
+  background-color: royalblue;
+  color: black;
+}
+
+.back-btn {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  text-decoration: none;
+  text-decoration-line: underline;
+  color: rgb(13, 20, 48);
+  font-weight: bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="form-box">
+  <h2>Register Now</h2>
+
+  <!-- Going to tq page-->
+  <form action="register_tq.html">
+
+    <input type="text" placeholder="Student Name" required>
+    <input type="email" placeholder="Email" required>
+
+    <select required>
+      <option value="">Select Event</option>
+      <option>Coding Contest</option>
+      <option>Robotics Show</option>
+      <option>AI Workshop</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <a href="index.html" class="back-btn" style="text-align: center;">Back to Home</a>
+</div>
+
+</body>
+</html>
